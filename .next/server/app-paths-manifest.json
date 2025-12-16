@@ -1,0 +1,17 @@
+{
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/about/page": "app/about/page.js",
+  "/book/page": "app/book/page.js",
+  "/contact/page": "app/contact/page.js",
+  "/dining/page": "app/dining/page.js",
+  "/entertainment/page": "app/entertainment/page.js",
+  "/experiences/page": "app/experiences/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/journal/[slug]/page": "app/journal/[slug]/page.js",
+  "/page": "app/page.js",
+  "/privacy/page": "app/privacy/page.js",
+  "/rooms/[slug]/page": "app/rooms/[slug]/page.js",
+  "/rooms/page": "app/rooms/page.js",
+  "/terms/page": "app/terms/page.js"
+}

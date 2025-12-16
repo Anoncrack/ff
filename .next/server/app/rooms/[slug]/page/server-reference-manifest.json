@@ -1,0 +1,20 @@
+{
+  "node": {
+    "40477c768bb9366ebec82624c397abd7d5d7267f67": {
+      "workers": {
+        "app/rooms/[slug]/page": {
+          "moduleId": 7952,
+          "async": false,
+          "exportedName": "subscribeToNewsletter",
+          "filename": "app/actions.ts"
+        }
+      },
+      "layer": {
+        "app/rooms/[slug]/page": "action-browser"
+      },
+      "exportedName": "subscribeToNewsletter",
+      "filename": "app/actions.ts"
+    }
+  },
+  "edge": {}
+}

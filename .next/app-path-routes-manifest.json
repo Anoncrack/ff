@@ -1,0 +1,17 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/about/page": "/about",
+  "/book/page": "/book",
+  "/contact/page": "/contact",
+  "/dining/page": "/dining",
+  "/entertainment/page": "/entertainment",
+  "/experiences/page": "/experiences",
+  "/favicon.ico/route": "/favicon.ico",
+  "/journal/[slug]/page": "/journal/[slug]",
+  "/page": "/",
+  "/privacy/page": "/privacy",
+  "/rooms/[slug]/page": "/rooms/[slug]",
+  "/rooms/page": "/rooms",
+  "/terms/page": "/terms"
+}

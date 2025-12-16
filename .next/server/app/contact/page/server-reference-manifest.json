@@ -1,0 +1,35 @@
+{
+  "node": {
+    "40477c768bb9366ebec82624c397abd7d5d7267f67": {
+      "workers": {
+        "app/contact/page": {
+          "moduleId": 99236,
+          "async": false,
+          "exportedName": "subscribeToNewsletter",
+          "filename": "app/actions.ts"
+        }
+      },
+      "layer": {
+        "app/contact/page": "action-browser"
+      },
+      "exportedName": "subscribeToNewsletter",
+      "filename": "app/actions.ts"
+    },
+    "403c3c877341cee4fda2ed08795917caeec27252e4": {
+      "workers": {
+        "app/contact/page": {
+          "moduleId": 99236,
+          "async": false,
+          "exportedName": "submitContactForm",
+          "filename": "app/actions.ts"
+        }
+      },
+      "layer": {
+        "app/contact/page": "action-browser"
+      },
+      "exportedName": "submitContactForm",
+      "filename": "app/actions.ts"
+    }
+  },
+  "edge": {}
+}

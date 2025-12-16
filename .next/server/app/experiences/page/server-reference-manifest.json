@@ -1,0 +1,20 @@
+{
+  "node": {
+    "40477c768bb9366ebec82624c397abd7d5d7267f67": {
+      "workers": {
+        "app/experiences/page": {
+          "moduleId": 13627,
+          "async": false,
+          "exportedName": "subscribeToNewsletter",
+          "filename": "app/actions.ts"
+        }
+      },
+      "layer": {
+        "app/experiences/page": "action-browser"
+      },
+      "exportedName": "subscribeToNewsletter",
+      "filename": "app/actions.ts"
+    }
+  },
+  "edge": {}
+}

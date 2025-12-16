@@ -1,0 +1,135 @@
+{
+  "node": {
+    "40477c768bb9366ebec82624c397abd7d5d7267f67": {
+      "workers": {
+        "app/_not-found/page": {
+          "moduleId": 25361,
+          "async": false,
+          "exportedName": "subscribeToNewsletter",
+          "filename": "app/actions.ts"
+        },
+        "app/about/page": {
+          "moduleId": 59573,
+          "async": false,
+          "exportedName": "subscribeToNewsletter",
+          "filename": "app/actions.ts"
+        },
+        "app/book/page": {
+          "moduleId": 72894,
+          "async": false,
+          "exportedName": "subscribeToNewsletter",
+          "filename": "app/actions.ts"
+        },
+        "app/contact/page": {
+          "moduleId": 99236,
+          "async": false,
+          "exportedName": "subscribeToNewsletter",
+          "filename": "app/actions.ts"
+        },
+        "app/dining/page": {
+          "moduleId": 69201,
+          "async": false,
+          "exportedName": "subscribeToNewsletter",
+          "filename": "app/actions.ts"
+        },
+        "app/entertainment/page": {
+          "moduleId": 88698,
+          "async": false,
+          "exportedName": "subscribeToNewsletter",
+          "filename": "app/actions.ts"
+        },
+        "app/experiences/page": {
+          "moduleId": 13627,
+          "async": false,
+          "exportedName": "subscribeToNewsletter",
+          "filename": "app/actions.ts"
+        },
+        "app/journal/[slug]/page": {
+          "moduleId": 24709,
+          "async": false,
+          "exportedName": "subscribeToNewsletter",
+          "filename": "app/actions.ts"
+        },
+        "app/page": {
+          "moduleId": 57526,
+          "async": false,
+          "exportedName": "subscribeToNewsletter",
+          "filename": "app/actions.ts"
+        },
+        "app/privacy/page": {
+          "moduleId": 46327,
+          "async": false,
+          "exportedName": "subscribeToNewsletter",
+          "filename": "app/actions.ts"
+        },
+        "app/rooms/[slug]/page": {
+          "moduleId": 7952,
+          "async": false,
+          "exportedName": "subscribeToNewsletter",
+          "filename": "app/actions.ts"
+        },
+        "app/rooms/page": {
+          "moduleId": 58230,
+          "async": false,
+          "exportedName": "subscribeToNewsletter",
+          "filename": "app/actions.ts"
+        },
+        "app/terms/page": {
+          "moduleId": 4601,
+          "async": false,
+          "exportedName": "subscribeToNewsletter",
+          "filename": "app/actions.ts"
+        }
+      },
+      "layer": {
+        "app/_not-found/page": "action-browser",
+        "app/about/page": "action-browser",
+        "app/book/page": "action-browser",
+        "app/contact/page": "action-browser",
+        "app/dining/page": "action-browser",
+        "app/entertainment/page": "action-browser",
+        "app/experiences/page": "action-browser",
+        "app/journal/[slug]/page": "action-browser",
+        "app/page": "action-browser",
+        "app/privacy/page": "action-browser",
+        "app/rooms/[slug]/page": "action-browser",
+        "app/rooms/page": "action-browser",
+        "app/terms/page": "action-browser"
+      },
+      "filename": "app/actions.ts",
+      "exportedName": "subscribeToNewsletter"
+    },
+    "401098c78b3cdbb3081415873072f36e43374b9bac": {
+      "workers": {
+        "app/book/page": {
+          "moduleId": 72894,
+          "async": false,
+          "exportedName": "createBooking",
+          "filename": "app/actions.ts"
+        }
+      },
+      "layer": {
+        "app/book/page": "action-browser"
+      },
+      "filename": "app/actions.ts",
+      "exportedName": "createBooking"
+    },
+    "403c3c877341cee4fda2ed08795917caeec27252e4": {
+      "workers": {
+        "app/contact/page": {
+          "moduleId": 99236,
+          "async": false,
+          "exportedName": "submitContactForm",
+          "filename": "app/actions.ts"
+        }
+      },
+      "layer": {
+        "app/contact/page": "action-browser"
+      },
+      "filename": "app/actions.ts",
+      "exportedName": "submitContactForm"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "x/Htj19tkgbe2y7nrBMkYeYKcNSDOmqJENuJuY13yuk="
+}
